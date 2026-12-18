@@ -336,6 +336,23 @@
     </div>
   </div>
 
+  <!-- 주문내역 조회 팝업 모달 -->
+  <div id="orderHistoryModal" class="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-4 shadow-2xl space-y-3 text-xs max-h-[85vh] flex flex-col">
+      <div class="flex items-center justify-between border-b pb-2 shrink-0">
+        <div class="font-bold text-slate-800 text-sm flex items-center gap-1.5">
+          <i class="fa-solid fa-clock-rotate-left text-blue-600"></i> 최근 주문 내역
+        </div>
+        <button type="button" onclick="closeOrderHistoryModal()" class="text-slate-500 text-base font-bold">&times;</button>
+      </div>
+      <div id="orderHistoryContent" class="overflow-y-auto flex-1 space-y-2 py-1 min-h-[120px]">
+        <div class="text-center py-8 text-slate-500">불러오는 중...</div>
+      </div>
+      <div class="pt-2 border-t shrink-0">
+        <button type="button" onclick="closeOrderHistoryModal()" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2.5 rounded-lg font-bold transition">닫기</button>
+      </div>
+    </div>
+  </div>
   <script>
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw4pC0BbJl-iwzj_J8tpOT8fBCmSbx7WM8gBIG6qWJT0fvHJ2fjMtbxF6UV7ll0FuJOjA/exec";
 
