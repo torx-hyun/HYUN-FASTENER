@@ -235,12 +235,14 @@
     </div>
 
   </main>
-<!-- 스크롤 따라다니는 주문내역 버튼 (우측 하단 고정) -->
-  <button type="button" onclick="openOrderHistoryModal()"
-    class="fixed bottom-24 right-4 z-40 bg-blue-900 hover:bg-blue-800 text-white px-4 py-3 rounded-full shadow-2xl border-2 border-white flex items-center gap-2 text-sm font-bold transition active:scale-95">
-    <i class="fa-solid fa-clock-rotate-left text-base"></i>
-    <span>주문내역</span>
-  </button>
+<!-- 스크롤 따라다니는 주문내역 버튼 (모바일 폭 안쪽 우측 하단 고정) -->
+  <div class="fixed bottom-20 left-0 right-0 max-w-md mx-auto pointer-events-none z-40 px-4 flex justify-end">
+    <button type="button" onclick="openOrderHistoryModal()"
+      class="pointer-events-auto bg-blue-900 hover:bg-blue-800 text-white px-4 py-3 rounded-full shadow-2xl border-2 border-white flex items-center gap-2 text-sm font-bold transition active:scale-95">
+      <i class="fa-solid fa-clock-rotate-left text-base"></i>
+      <span>주문내역</span>
+    </button>
+  </div>
 
   
   <!-- 하단 발주 접수 버튼 -->
